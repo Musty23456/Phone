@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Phone Lookup"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/editPhoneNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Shigar da lambar waya, misali +2348012345678"
+        android:inputType="phone" />
+
+    <Button
+        android:id="@+id/btnLookup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Duba"
+        android:layout_marginTop="12dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:id="@+id/resultText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:lineSpacingExtra="6dp" />
+
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnSearchWeb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bincika lambar a yanar gizo"
+        android:layout_marginTop="12dp"
+        android:visibility="gone" />
+
+</LinearLayout>
